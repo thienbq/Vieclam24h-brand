@@ -1,6 +1,6 @@
 # Vieclam24h — Quy chuẩn slide thuyết trình 2026
 
-> Phiên bản: **1.2 · cập nhật 11.11.2026** (gom chữ về 7 cỡ cố định)
+> Phiên bản: **1.3 · cập nhật 29.12.2026** (thêm mục 9B: luật để AI dựng thẳng slide mà vẫn gọn và đẹp)
 > Áp dụng cho mọi file thuyết trình mang tên Vieclam24h: báo cáo thị trường, đề xuất, kế hoạch, họp nội bộ, thuyết trình với đối tác.
 > Dựa trên **Brand Guideline 2026** và file mẫu **Vieclam24h_Slide_Template_11-11-2026.pptx**.
 
@@ -9,7 +9,7 @@
 ## 0. Bốn quy tắc bắt buộc
 
 1. **Không dùng AI để làm slide → bắt buộc dùng file mẫu** `Vieclam24h_Slide_Template_11-11-2026.pptx`. Không tự tạo slide trắng, không dùng theme có sẵn của Google Slides / PowerPoint.
-2. **Có dùng AI → đính kèm file quy chuẩn này** để AI xếp nội dung vào đúng slide mẫu, rồi đổ nội dung vào file mẫu (xem mục 9).
+2. **Có dùng AI → đính kèm file quy chuẩn này** để AI xếp nội dung vào đúng slide mẫu, rồi đổ nội dung vào file mẫu (xem mục 9). AI dựng thẳng slide thì bắt buộc theo **mục 9B**.
 3. **Tên thương hiệu luôn viết là `Vieclam24h`**: chữ V viết hoa, liền, không dấu.
 4. **AI không được sửa nội dung khi áp template.** AI chỉ chọn slide mẫu và xếp chữ vào đúng chỗ: giữ nguyên **từng chữ, từng con số, thứ tự ý** của bản gốc. Thấy nội dung có vấn đề (sai tên thương hiệu, thiếu nguồn, quá dài, số liệu vênh…) thì **ghi vào danh sách Đề xuất riêng**, không tự sửa. Người làm slide đọc đề xuất và tự quyết định.
 
@@ -232,7 +232,12 @@ Các dạng phức tạp (biểu đồ, quy trình, bảng…) → **nhân bản
 
 **Nguyên tắc: AI xếp chỗ, không sửa chữ.**
 AI chọn slide mẫu phù hợp và chia nội dung vào đúng ô. **Nội dung gốc giữ nguyên 100%**: không viết lại, không cắt bớt, không thêm ý, không làm tròn số, không đổi thứ tự. Mọi góp ý của AI nằm ở **phần Đề xuất riêng** và chỉ được áp dụng khi người làm slide đồng ý.
-Thiết kế vẫn làm trong file mẫu. Không dùng slide do AI tự thiết kế để gửi đi.
+Thiết kế vẫn làm trong file mẫu. Slide do AI dựng chỉ được gửi đi khi làm từ file mẫu, qua hết phần tự soát ở **mục 9B** và có người xem lại.
+
+- **9A:** AI xếp nội dung, bạn tự dựng trong file mẫu.
+- **9B:** AI dựng thẳng slide.
+
+### 9A. AI xếp nội dung, bạn tự dựng
 
 | AI được làm | AI không được làm |
 |---|---|
@@ -288,10 +293,134 @@ Kiểm tra dàn ý slide sau theo quy chuẩn Vieclam24h đính kèm. KHÔNG s�
 
 ---
 
+### 9B. AI dựng thẳng slide (Claude, Gemini, ChatGPT có công cụ tạo slide)
+
+Dùng khi AI tạo hoặc sửa trực tiếp file Google Slides / PowerPoint. Mọi quy tắc giữ nguyên nội dung ở trên vẫn áp dụng.
+
+> **Dành cho AI:** đây là luật bắt buộc, không phải gợi ý. Đơn vị là inch trên khổ 10 × 5,625. Làm theo số, không ước lượng bằng mắt. Chưa qua hết mục **D** thì chưa được báo xong.
+
+#### A. Khung cố định của mọi slide nội dung
+
+| Thành phần | x | y | rộng | cao | Ghi chú |
+|---|---|---|---|---|---|
+| Kicker | 0,68 | 0,33 | 8,4 *(5,9 nếu có cột phải)* | 0,28 | 8pt Bold, chấm cyan ở x 0,5 |
+| Tiêu đề | 0,5 | 0,66 | 9,0 *(5,95 nếu có cột phải)* | 0,72 | 24pt Bold, tối đa 2 dòng |
+| Nội dung | 0,5 | 1,55 *(1,65 nếu tiêu đề 2 dòng)* | 9,0 *(5,95 nếu có cột phải)* | đến 4,95 | Có thanh kết luận thì dừng ở 4,20 |
+| Thanh kết luận *(nếu cần)* | 0,5 | 4,38 | bằng nội dung | 0,57 | 11pt, tối đa 2 dòng |
+| Cột phải *(nếu có)* | 6,80 | 0 | 3,20 | 5,625 | Nội dung bên trong từ x 7,05 đến 9,80, bắt đầu ở y 1,45 |
+| Nguồn | 1,68 | 5,16 | 5,0 | 0,30 | 8pt, tối đa 2 dòng, dừng trước cột phải |
+| Logo, số trang | – | – | – | – | Đã gắn sẵn trong file mẫu, không dời |
+
+- Tiêu đề, nội dung, logo **thẳng cùng một mép trái x = 0,5**. Ô chữ đặt lề trong bằng 0; phần mềm không cho thì dời ô sang trái đúng bằng lề đó.
+- Kicker và tiêu đề nằm **cùng vị trí trên mọi slide**, lật trang không được nhảy.
+- Khoảng cách chỉ dùng **0,1 · 0,2 · 0,3 · 0,4**. Khoảng giữa hai nhóm luôn lớn hơn khoảng bên trong nhóm.
+
+#### B. Chọn bố cục theo loại nội dung
+
+| Nội dung | Bố cục | Thông số |
+|---|---|---|
+| 2–3 chỉ số so hai kỳ | **Hàng số + thanh so sánh** | Mỗi hàng cao 0,85. Số 30pt ở x 0,5, rộng 1,5. Nhãn 11pt Bold và 2 thanh ngang từ x 2,1. Kỳ này Purple, kỳ trước Xám tím |
+| 3–4 chỉ số rời nhau | **Hàng số** | 3 cột rộng 2,87 hoặc 4 cột rộng 2,10, cách 0,2. Số 30pt, mô tả 11pt tối đa 2 dòng. Không cần icon |
+| Xu hướng, xếp hạng | **Biểu đồ + cột phải** | Biểu đồ rộng 5,95. Cột phải tối đa 2 nhận định hoặc 3 số |
+| So sánh hai nhóm | **Hai cột** | Mỗi cột rộng 4,4, cách 0,2. Hai cột cao bằng nhau, số ý bằng nhau |
+| Nhiều dòng dữ liệu | **Bảng** | Tối đa 8 hàng, mỗi hàng cao 0,30–0,55, chia đều cho vừa vùng nội dung. Cách tiêu đề ít nhất 0,2. Số căn phải hoặc căn giữa, chữ căn trái |
+| 3 ý ngang hàng | **3 thẻ** | Cùng cao, cùng lề trong 0,2, tiêu đề các thẻ nằm cùng một dòng |
+
+> Slide mẫu **#11** (4 icon + 4 số) chỉ dùng khi bốn số thật sự ngang vai và không có gì khác trên slide. Có so sánh hai kỳ, hoặc phải thêm khối bối cảnh, thì dùng **Hàng số + thanh so sánh** và đưa bối cảnh sang cột phải.
+
+Không có bố cục khớp thì chọn cái gần nhất và **tách slide**, không trộn hai bố cục trên một slide.
+
+#### C. Lỗi làm slide xấu, cấm
+
+**Nhịp và phân cấp**
+1. Mỗi slide có **một** điểm to nhất. Bốn con số bằng nhau, bốn icon bằng nhau thì mắt không biết nhìn đâu.
+2. Tối đa **một** khối nền Purple đậm trên một slide nội dung.
+3. Tối đa **3 lớp thông tin** (vd: số chính, bối cảnh, kết luận). Lớp thứ tư chuyển sang slide sau.
+4. Thanh kết luận chỉ dùng khi nói thêm điều tiêu đề chưa nói. Không gắn mặc định vào mọi slide.
+5. Không để quá 3 slide liền nhau cùng một bố cục.
+
+**Căn chỉnh**
+
+6. Lệch từ 0,02 trở lên là lỗi. Khối cùng hàng phải cùng y, cùng cao; khối cùng cột phải cùng x, cùng rộng.
+7. Không khối nào chạm hoặc đè khối khác. Nguồn không chạy vào cột phải.
+8. Bo góc **một** kiểu cho cả file (0,1). Không bo riêng một góc, không trộn khối vuông với khối bo tròn.
+
+**Chữ**
+
+9. Không căn đều hai bên (justify): chữ giãn thành lỗ trống.
+10. Không để một, hai chữ rớt xuống dòng cuối; tiêu đề 2 dòng thì ngắt cho hai dòng gần bằng nhau. Chỉnh chỗ ngắt dòng hoặc độ rộng ô, **không đổi chữ**.
+11. Không đổi cỡ chữ giữa một câu.
+12. Tiêu đề màu Purple. Nếu tô Violet thì chỉ một cụm mang kết luận.
+13. Chữ in đậm không quá 1/3 một đoạn.
+
+**Biểu đồ**
+
+14. Đã ghi số trên cột thì bỏ trục số và lưới.
+15. Chữ trong biểu đồ tối thiểu 8pt, số liệu 11pt. Nhỏ hơn thì biểu đồ đang chứa quá nhiều.
+16. Không dùng hai trục tung. Hai đơn vị khác nhau thì làm hai biểu đồ.
+17. Một màu một nghĩa trong cả file: năm nay luôn Purple, năm trước luôn Xám tím.
+18. Cột bắt đầu từ 0. Sắp từ cao xuống thấp, trừ dữ liệu theo thời gian. Nhóm "Khác" để cuối.
+
+**Hình**
+
+19. Không dùng một ảnh hai lần trong một file, kể cả các trang mở phần.
+20. Icon chỉ dùng khi giúp phân biệt nội dung. Để trang trí thì bỏ.
+21. Ảnh không viền. Người cắt nền phải chạm đáy khối, không lơ lửng.
+
+**File**
+
+22. Không để ô trống, chữ mẫu, slide thiếu tiêu đề, hai phiên bản của cùng một slide.
+
+#### D. Tự soát, bắt buộc trước khi báo xong
+
+1. **Xuất từng slide ra ảnh và mở ra nhìn.** Không kết luận chỉ từ dữ liệu file.
+2. Nheo mắt ở cỡ nhỏ: có thấy ngay điểm chính không?
+3. Dò 22 lỗi ở mục C. Có lỗi thì sửa rồi **xuất ảnh lại**, lặp đến khi sạch.
+4. Xem cả file dạng lưới ảnh nhỏ: tiêu đề có nhảy không, có lặp ảnh, lặp bố cục không.
+5. So từng con số với bản gốc.
+6. Báo lại: slide nào đã sửa gì, còn chỗ nào cần người quyết định. Không xem được ảnh thì **nói rõ là chưa kiểm tra bằng mắt**.
+
+#### E. Lưu ý khi AI thao tác trên file
+
+- **Nhân bản slide mẫu rồi thay nội dung**, không dựng từ slide trắng, để giữ logo, số trang, font.
+- Sửa file của người khác: **làm trên bản sao**, trừ khi được bảo sửa thẳng.
+- Google Slides không tự thu chữ khi tràn. Kích thước thật của khối = kích thước gốc × tỉ lệ (scale).
+- Biểu đồ làm bằng biểu đồ thật của Slides / Sheets / PowerPoint để còn sửa được, không dán ảnh.
+
+#### F. Câu lệnh copy sẵn
+
+**Làm slide mới** (đính kèm file này + file mẫu + nội dung):
+
+```text
+Làm slide Vieclam24h từ nội dung đính kèm, cho [người nghe], khoảng [số] slide.
+Đọc hết file Slide Guideline trước, làm theo mục 9B.
+Nhân bản slide từ file mẫu, không dựng từ slide trắng. Giữ nguyên nội dung và số liệu, góp ý ghi riêng.
+Trước khi dựng, cho tôi xem danh sách: slide số mấy, tiêu đề, bố cục nào ở mục B.
+Dựng xong, xuất từng slide ra ảnh, tự soát theo mục D, sửa hết lỗi rồi mới gửi.
+```
+
+**Làm đẹp slide có sẵn:**
+
+```text
+Đây là slide đã có: [link hoặc file]. Đọc file Slide Guideline đính kèm, mục 9B.
+Bước 1: xem từng slide bằng ảnh, liệt kê lỗi theo mục C (slide, lỗi số mấy, cách sửa). Chưa sửa gì.
+Bước 2: tôi duyệt xong thì sửa trên BẢN SAO. Giữ nguyên chữ và số liệu.
+Bước 3: xuất ảnh lại, tự soát theo mục D, gửi tôi ảnh trước và sau.
+```
+
+**Một slide nhìn chưa ổn:**
+
+```text
+Slide [số] nhìn rối. Theo mục 9B: chỉ ra điểm chính của slide là gì, chọn lại bố cục ở mục B, bỏ thứ không phục vụ điểm chính. Giữ nguyên chữ và số liệu. Cho tôi xem ảnh trước và sau.
+```
+
+---
+
 ## 10. Kiểm tra trước khi gửi
 
 - [ ] Làm trên **file mẫu** Vieclam24h, không phải slide trắng hay theme khác.
 - [ ] Có dùng AI: nội dung trong slide **khớp bản gốc**, chỉ khác ở những đề xuất bạn đã tự duyệt.
+- [ ] AI dựng thẳng slide: đã qua phần tự soát **mục 9B.D**, và bạn đã tự lướt lại từng slide.
 - [ ] Đã **xoá slide hướng dẫn** (#2) và các slide mẫu không dùng.
 - [ ] Tên thương hiệu viết đúng **Vieclam24h** ở mọi chỗ, kể cả tên file.
 - [ ] Mỗi tiêu đề là một **câu kết luận**; kicker đúng số phần.
@@ -309,5 +438,6 @@ Kiểm tra dàn ý slide sau theo quy chuẩn Vieclam24h đính kèm. KHÔNG s�
 ## 11. Ghi chú cho đội thương hiệu (cần cập nhật file mẫu)
 
 - [ ] Slide kết đang để email mẫu `email@vieclam24h.vn`. Brand Guideline dùng `@nhanlucsieuviet.com` → cần thống nhất một tên miền.
+- [ ] Slide mẫu **#11** (4 icon + 4 số) dễ ra slide đều đều, không có điểm chính → thay bằng bố cục Hàng số + thanh so sánh.
 - [ ] Màu **Xám tím `#D3CCE6`** chưa có trong Brand Guideline → bổ sung vào nhóm màu dữ liệu.
 - [ ] Bổ sung link file Google Sheets biểu đồ mẫu ("Vieclam24h-Bieu-do-mau") vào mục Tài nguyên.

@@ -75,7 +75,7 @@ Cho AI đọc file quy chuẩn rồi mới giao việc. AI **không sửa nội 
 
 ## 03 · Làm slide
 
-Hai lối đi, cùng về một đích: **file mẫu Vieclam24h**.
+Ba lối đi, cùng về một đích: **file mẫu Vieclam24h**.
 
 <details>
 <summary><b>▸ Cách 1 · Tự làm</b> &nbsp;<sub>(bấm để mở)</sub></summary>
@@ -116,6 +116,30 @@ Nội dung: [dán nội dung]
 4. Làm tiếp **Cách 1**: nhân bản đúng slide AI chọn, dán **Phần A** vào.
 
 <sub>Thêm câu lệnh góp ý: mục 9 file B.</sub>
+
+</details>
+
+<details>
+<summary><b>▸ Cách 3 · Nhờ AI dựng thẳng slide</b> &nbsp;<sub>(bấm để mở)</sub></summary>
+
+<br>
+
+Dành cho AI tạo hoặc sửa được file Google Slides, PowerPoint. AI dựng theo luật ở **mục 9B** file **B**, tự xem lại bằng ảnh rồi mới gửi.
+
+1. Đính kèm **B · Slide Guideline**, **C · Slide Template** và nội dung.
+2. Dán câu lệnh, sửa phần `[ ]`, gửi:
+
+```
+Làm slide Vieclam24h từ nội dung đính kèm, cho [người nghe], khoảng [số] slide.
+Đọc hết file Slide Guideline trước, làm theo mục 9B.
+Nhân bản slide từ file mẫu, không dựng từ slide trắng. Giữ nguyên nội dung và số liệu, góp ý ghi riêng.
+Trước khi dựng, cho tôi xem danh sách: slide số mấy, tiêu đề, bố cục nào ở mục B.
+Dựng xong, xuất từng slide ra ảnh, tự soát theo mục D, sửa hết lỗi rồi mới gửi.
+```
+
+3. Lướt lại từng slide trước khi gửi đi.
+
+<sub>Đã có slide, muốn làm đẹp lại: câu lệnh ở mục 9B.F file B.</sub>
 
 </details>
 
