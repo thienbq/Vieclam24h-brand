@@ -1,6 +1,6 @@
 # Vieclam24h — Quy chuẩn slide thuyết trình 2026
 
-> Phiên bản: **1.3 · cập nhật 29.12.2026** (thêm mục 9B: luật để AI dựng thẳng slide mà vẫn gọn và đẹp)
+> Phiên bản: **1.4 · cập nhật 29.12.2026** (mục 9B: luật để AI dựng thẳng slide gọn, đẹp và mỗi deck một cá tính)
 > Áp dụng cho mọi file thuyết trình mang tên Vieclam24h: báo cáo thị trường, đề xuất, kế hoạch, họp nội bộ, thuyết trình với đối tác.
 > Dựa trên **Brand Guideline 2026** và file mẫu **Vieclam24h_Slide_Template_11-11-2026.pptx**.
 
@@ -299,6 +299,14 @@ Dùng khi AI tạo hoặc sửa trực tiếp file Google Slides / PowerPoint. M
 
 > **Dành cho AI:** đây là luật bắt buộc, không phải gợi ý. Đơn vị là inch trên khổ 10 × 5,625. Làm theo số, không ước lượng bằng mắt. Chưa qua hết mục **D** thì chưa được báo xong.
 
+**Lấy file mẫu ở đâu** (AI tự tải nếu mở được link, không thì xin người dùng đính kèm):
+
+- File mẫu 30 slide: https://raw.githubusercontent.com/thienbq/Vieclam24h-brand/main/Vieclam24h_Slide_Template_11-11-2026.pptx
+- Luật này, bản mới nhất: https://raw.githubusercontent.com/thienbq/Vieclam24h-brand/main/Vieclam24h_Slide_Guideline_11-11-2026.md
+- Brand Guideline: https://raw.githubusercontent.com/thienbq/Vieclam24h-brand/main/Vieclam24h_Brand_Guideline_2026.md
+
+Lấy từ file mẫu: logo, font, màu, ảnh, icon, vị trí khung. **Không bê nguyên bố cục cả deck**, đọc mục **F** trước khi dựng.
+
 #### A. Khung cố định của mọi slide nội dung
 
 | Thành phần | x | y | rộng | cao | Ghi chú |
@@ -383,20 +391,62 @@ Không có bố cục khớp thì chọn cái gần nhất và **tách slide**, 
 
 #### E. Lưu ý khi AI thao tác trên file
 
-- **Nhân bản slide mẫu rồi thay nội dung**, không dựng từ slide trắng, để giữ logo, số trang, font.
+- **Bắt đầu từ slide trong file mẫu**, không từ slide trắng, để giữ logo, số trang, font. Sau đó được đổi bố cục theo mục F.
 - Sửa file của người khác: **làm trên bản sao**, trừ khi được bảo sửa thẳng.
 - Google Slides không tự thu chữ khi tràn. Kích thước thật của khối = kích thước gốc × tỉ lệ (scale).
 - Biểu đồ làm bằng biểu đồ thật của Slides / Sheets / PowerPoint để còn sửa được, không dán ảnh.
 
-#### F. Câu lệnh copy sẵn
+#### F. Mỗi deck một cá tính
 
-**Làm slide mới** (đính kèm file này + file mẫu + nội dung):
+File mẫu là **điểm xuất phát**, không phải khuôn đúc. Hai deck khác nội dung mà nhìn y hệt nhau là chưa đạt.
+
+![Cùng một nội dung, ba hướng khác nhau](assets/demo-3-huong-slide.jpg)
+
+**Khoá và mở**
+
+| Khoá, deck nào cũng giống | Mở, phải khác theo nội dung |
+|---|---|
+| Logo gốc, font Lexend, bảng màu mục 3 | Bố cục bìa, mở phần, kết |
+| Vị trí kicker, tiêu đề, nguồn, số trang ở slide nội dung | Motif xuyên suốt deck |
+| Lề, thang cỡ chữ, 23 lỗi ở mục C | Màu nào chiếm nhiều: trắng, Lavender hay Purple |
+| Giữ nguyên nội dung và số liệu | Cách biến số liệu thành hình |
+
+**Cách làm**
+
+1. **Tìm ý.** Đọc hết nội dung, viết một câu: *"Deck này kể chuyện gì?"* Motif phải ra từ câu đó, không chọn vì đẹp.
+2. **Chọn một motif**, dùng ở ít nhất 3 nơi (bìa, mở phần, một slide nội dung) và mỗi lần xuất hiện phải có nghĩa:
+
+| Motif | Hợp với | Cách dùng |
+|---|---|---|
+| **Con người** | Câu chuyện, tuyển dụng, văn hoá | Ảnh người thật cắt nền hoặc ảnh nửa slide, mỗi phần một người khác |
+| **Con số** | Báo cáo, kết quả | Một số cực to làm hình chính, số khác lùi về sau |
+| **Đường đi** | Kế hoạch, lộ trình, quy trình | Mũi tên lấy cảm hứng từ biểu tượng Vieclam24h, sang phần mới thì sáng thêm một chặng |
+| **Đối thoại** | Khảo sát, hai phía, trước và sau | Slide chia đôi, mỗi bên một màu nền, một giọng |
+| **Vật thể** | Chủ đề có đồ vật riêng | Một vật lấy từ nội dung (thẻ nhân viên, tờ lịch, ghế trống), đổi trạng thái theo từng phần |
+| **Chớp AI** | Nội bộ, hướng dẫn, đào tạo | Chỉ dùng hình Chớp có sẵn, mỗi phần một dáng |
+
+3. **Làm 1–2 slide "nhớ đời"**: chỗ quan trọng nhất của deck, chỉ một ý, chiếm trọn slide.
+4. **Đề xuất 3 hướng khác nhau thật**, mỗi hướng gồm ảnh bìa + một mở phần + một slide nội dung, để người làm chọn rồi mới dựng hết. Ba hướng chỉ khác màu nền thì tính là một.
+5. **So với deck trước** nếu người làm có đưa: đổi ít nhất motif, bố cục bìa và màu chủ đạo.
+
+**Giới hạn**
+
+- Số hoặc chữ dùng **làm hình ảnh** được vượt thang cỡ chữ ở mục 4, tối đa một cụm mỗi slide.
+- Bố cục ở mục B được biến thể, miễn giữ khung ở mục A.
+- Slide nhiều số liệu thì ưu tiên dễ đọc, motif lùi lại hoặc bỏ.
+- **Không tự vẽ** logo, Chớp, người, icon thay cho hình gốc. Thiếu hình thì ghi `[CẦN HÌNH: mô tả]` và viết prompt để người làm tạo.
+- Sáng tạo nằm ở ý và bố cục, không phải thêm gradient, bóng đổ, hoạ tiết.
+
+#### G. Câu lệnh copy sẵn
+
+**Làm slide mới** (đính kèm file này + nội dung; AI không mở được link thì đính kèm thêm file mẫu):
 
 ```text
 Làm slide Vieclam24h từ nội dung đính kèm, cho [người nghe], khoảng [số] slide.
 Đọc hết file Slide Guideline trước, làm theo mục 9B.
-Nhân bản slide từ file mẫu, không dựng từ slide trắng. Giữ nguyên nội dung và số liệu, góp ý ghi riêng.
-Trước khi dựng, cho tôi xem danh sách: slide số mấy, tiêu đề, bố cục nào ở mục B.
+Tải file mẫu theo link trong mục 9B, lấy logo, font, màu, khung. Giữ nguyên nội dung và số liệu, góp ý ghi riêng.
+Bước 1: theo mục F, đề xuất 3 hướng khác nhau thật, mỗi hướng cho tôi xem ảnh bìa, một mở phần, một slide nội dung. Dừng lại chờ tôi chọn.
+Bước 2: dựng cả deck theo hướng đã chọn.
 Dựng xong, xuất từng slide ra ảnh, tự soát theo mục D, sửa hết lỗi rồi mới gửi.
 ```
 
@@ -422,6 +472,7 @@ Slide [số] nhìn rối. Theo mục 9B: chỉ ra điểm chính của slide là
 - [ ] Làm trên **file mẫu** Vieclam24h, không phải slide trắng hay theme khác.
 - [ ] Có dùng AI: nội dung trong slide **khớp bản gốc**, chỉ khác ở những đề xuất bạn đã tự duyệt.
 - [ ] AI dựng thẳng slide: đã qua phần tự soát **mục 9B.D**, và bạn đã tự lướt lại từng slide.
+- [ ] Deck có motif riêng, không y hệt file mẫu hay deck trước (mục 9B.F).
 - [ ] Đã **xoá slide hướng dẫn** (#2) và các slide mẫu không dùng.
 - [ ] Tên thương hiệu viết đúng **Vieclam24h** ở mọi chỗ, kể cả tên file.
 - [ ] Mỗi tiêu đề là một **câu kết luận**; kicker đúng số phần.

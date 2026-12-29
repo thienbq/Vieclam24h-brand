@@ -126,20 +126,24 @@ Nội dung: [dán nội dung]
 
 Dành cho AI tạo hoặc sửa được file Google Slides, PowerPoint. AI dựng theo luật ở **mục 9B** file **B**, tự xem lại bằng ảnh rồi mới gửi.
 
-1. Đính kèm **B · Slide Guideline**, **C · Slide Template** và nội dung.
+<p align="center"><img src="assets/demo-3-huong-slide.jpg" alt="Cùng một nội dung, ba hướng slide khác nhau" width="100%"></p>
+
+1. Đính kèm **B · Slide Guideline** và nội dung. AI không mở được link thì đính kèm thêm **C · Slide Template**.
 2. Dán câu lệnh, sửa phần `[ ]`, gửi:
 
 ```
 Làm slide Vieclam24h từ nội dung đính kèm, cho [người nghe], khoảng [số] slide.
 Đọc hết file Slide Guideline trước, làm theo mục 9B.
-Nhân bản slide từ file mẫu, không dựng từ slide trắng. Giữ nguyên nội dung và số liệu, góp ý ghi riêng.
-Trước khi dựng, cho tôi xem danh sách: slide số mấy, tiêu đề, bố cục nào ở mục B.
+Tải file mẫu theo link trong mục 9B, lấy logo, font, màu, khung. Giữ nguyên nội dung và số liệu, góp ý ghi riêng.
+Bước 1: theo mục F, đề xuất 3 hướng khác nhau thật, mỗi hướng cho tôi xem ảnh bìa, một mở phần, một slide nội dung. Dừng lại chờ tôi chọn.
+Bước 2: dựng cả deck theo hướng đã chọn.
 Dựng xong, xuất từng slide ra ảnh, tự soát theo mục D, sửa hết lỗi rồi mới gửi.
 ```
 
-3. Lướt lại từng slide trước khi gửi đi.
+3. AI đưa 3 hướng, bạn chọn một, AI dựng tiếp.
+4. Lướt lại từng slide trước khi gửi đi.
 
-<sub>Đã có slide, muốn làm đẹp lại: câu lệnh ở mục 9B.F file B.</sub>
+<sub>Đã có slide, muốn làm đẹp lại: câu lệnh ở mục 9B.G file B.</sub>
 
 </details>
 
