@@ -147,7 +147,7 @@ Các dạng phức tạp (biểu đồ, quy trình, bảng…) → **nhân bản
 |---|---|---|---|
 | 1 | Bìa có ảnh người | Mọi bài thuyết trình | Tên 2–3 dòng · câu nhấn ≤ 8 từ · 3 chủ đề · `Vieclam24h · MM.YYYY` |
 | 2 | Hướng dẫn dùng template | — | **Xoá trước khi gửi** |
-| 3 | Mở đầu + thanh thông tin | Bối cảnh, mục đích | 2 đoạn ngắn · thanh tím: Nguồn dữ liệu · Kỳ phân tích · Phạm vi |
+| 3 | Mở đầu (thanh thông tin **không bắt buộc**) | Bối cảnh, mục đích | 2 đoạn ngắn · thanh tím chỉ giữ khi có đúng 2–3 thông tin ngắn, mỗi cái 1 dòng. Không có hoặc dài hơn thì **xoá thanh**, chuyển thông tin dữ liệu xuống dòng nguồn hoặc phụ lục |
 | 4 | Mục lục 4 phần | Bài có từ 3 phần | Mỗi phần: số · tên · 3 mục. Phần đang nói tô tím |
 | 5 | Mở phần | Đầu mỗi phần | Số phần · tên 2 dòng · câu nhấn · 3 mục |
 | 6 | Slide chữ | Liệt kê ý | 3–5 ý · mỗi dòng một ý · động từ lên trước |
@@ -369,13 +369,14 @@ Không có bố cục khớp thì chọn cái gần nhất và **tách slide**, 
 
 **File**
 
-22. Không để ô trống, chữ mẫu, slide thiếu tiêu đề, hai phiên bản của cùng một slide.
+22. Không cố lấp cho đủ khung của slide mẫu. Khối phụ (thanh thông tin, icon, thẻ, ảnh) không có nội dung phù hợp thì xoá, để khoảng trống.
+23. Không để ô trống, chữ mẫu, slide thiếu tiêu đề, hai phiên bản của cùng một slide.
 
 #### D. Tự soát, bắt buộc trước khi báo xong
 
 1. **Xuất từng slide ra ảnh và mở ra nhìn.** Không kết luận chỉ từ dữ liệu file.
 2. Nheo mắt ở cỡ nhỏ: có thấy ngay điểm chính không?
-3. Dò 22 lỗi ở mục C. Có lỗi thì sửa rồi **xuất ảnh lại**, lặp đến khi sạch.
+3. Dò 23 lỗi ở mục C. Có lỗi thì sửa rồi **xuất ảnh lại**, lặp đến khi sạch.
 4. Xem cả file dạng lưới ảnh nhỏ: tiêu đề có nhảy không, có lặp ảnh, lặp bố cục không.
 5. So từng con số với bản gốc.
 6. Báo lại: slide nào đã sửa gì, còn chỗ nào cần người quyết định. Không xem được ảnh thì **nói rõ là chưa kiểm tra bằng mắt**.
